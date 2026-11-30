@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+5b23930d61408c992f870b986d52ac35ac07821a6914eaf0e66e91668e5a0f5c  sc_moba_win_lin_v1.0.0.zip
+a2631ad3d9bb7b352da7fd028e5217a33bdbf9f720e3f56403956e593c28d195  install_moba.ps1
